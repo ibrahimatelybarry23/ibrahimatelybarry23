@@ -30,6 +30,13 @@
 <br/>  
 
 
+## Progetti
+
+- **I paguri**: app Android in Java per il Laboratorio in Campo, sviluppata per il corso di Ingegneria del Software. Tecnologie: Java, Android Studio, Room/SQLite, LaTeX per la documentazione. [Repository](https://github.com/ibrahimatelybarry23/progetto-is-2025-i-paguri)
+
+<br/>  
+
+
 ## Connect with me  
 <div align="center">
 <a href="https://github.com/ibrabarry23" target="_blank">
@@ -49,7 +56,7 @@
 
 
 ## Github Stats  
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=ibrabarry23&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=ibrahimatelybarry23&show_icons=true&count_private=true&hide_border=true" align="center" /></div>  
 
 <br/>  
 
@@ -58,7 +65,7 @@
 <br/>  
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=ibrabarry23&&style=flat-square" align="center" />
+<img src="https://komarev.com/ghpvc/?username=ibrahimatelybarry23&&style=flat-square" align="center" />
 </div>  
   
 
